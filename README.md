@@ -201,15 +201,33 @@ cd frontend
 npm test
 ```
 
+See [STAKEHOLDER_TEST_REPORT.md](STAKEHOLDER_TEST_REPORT.md) for comprehensive stakeholder page testing results.
+
+## Frontend Documentation
+
+See [FRONTEND_GUIDE.md](FRONTEND_GUIDE.md) for complete documentation on:
+- All frontend pages and features
+- UI component library
+- API integration
+- Design system
+- Usage examples
+
 ## Development Roadmap
 
 See [ROADMAP.md](ROADMAP.md) for detailed development plans, feature priorities, and implementation timelines.
 
-**Current Phase**: Production Readiness (Weeks 1-4)
+**Current Status**: Frontend pages complete and tested
+- Home page with document upload
+- Communications list and detail pages
+- Stakeholders list and detail pages
+- Commitments dashboard with status management
+- Complete UI component library
+
+**Next Phase**: Production Readiness (Weeks 1-4)
 - Implementing async processing with Celery
 - Adding authentication and authorization
-- Completing missing frontend pages
 - Building validation and quality control systems
+- Adding edit capabilities for all entities
 
 ## License
 
